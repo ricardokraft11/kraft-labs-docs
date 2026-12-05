@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ClearAnswers for Confluence Documentation | Kraft Labs</title>
+  <style>
+:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
+nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
+h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
+code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+a { color: var(--accent); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">Kraft Labs</a>
+      <a href="../clearanswers/index.html">ClearAnswers Docs</a>
+      <a href="../clearanswers/privacy.html">Privacy &amp; Security</a>
+      <a href="../clearanswers/support.html">Support</a>
+      <a href="../clearanswers/terms.html">Terms</a>
+    </nav>
+    
+<span class="badge">Runs on Atlassian · Forge-Native</span>
+<h1>ClearAnswers for Confluence</h1>
+<p>Internal Q&amp;A built 100% on Atlassian Forge. Your questions, answers, votes, and role policies stay inside your Atlassian tenant via Forge SQL and Forge KVS.</p>
+
+<h2>Key Capabilities</h2>
+<ul>
+  <li><strong>Full-text answer search:</strong> indexes title, question body, and every answer with accent-insensitive, prefix-aware ranking.</li>
+  <li><strong>Global Hub + Space Hubs:</strong> access site-wide Q&amp;A under <em>Apps &rarr; ClearAnswers</em> and per-space Q&amp;A in every space sidebar.</li>
+  <li><strong>Inline Page Macro &amp; Byline Badge:</strong> embed <em>Questions on this page</em> on any Confluence page and view live open question counts in the page header.</li>
+  <li><strong>Promote to FAQ Page:</strong> turn a solved question and its accepted answer into a native Confluence page under the linked parent page.</li>
+  <li><strong>Per-Space Role Matrix:</strong> configure Askers, Responders (experts), Moderators, Space Q&amp;A Admins, and tag allow-lists per space. Confluence site administrators always retain full administrative access.</li>
+  <li><strong>One-Click Export:</strong> export lossless JSON or formula-injection-safe CSV for the whole site or a single space.</li>
+</ul>
+
+<h2>Quick Start</h2>
+<ol>
+  <li>Install <strong>ClearAnswers for Confluence</strong> from the Atlassian Marketplace.</li>
+  <li>Open <strong>Apps &rarr; ClearAnswers</strong> to view the global Q&amp;A hub or open any space sidebar &rarr; <strong>Questions &amp; Answers</strong>.</li>
+  <li>Type <code>/Questions on this page</code> in the Confluence editor to link questions directly to a documentation page.</li>
+  <li>Confluence administrators can configure per-space roles and export data under <strong>Settings &rarr; ClearAnswers</strong>.</li>
+</ol>
+
+<h2>Licensing Behavior</h2>
+<p>ClearAnswers uses Atlassian Marketplace cloud licensing. If a subscription lapses, ClearAnswers transitions gracefully to read-only mode so existing questions, search, and JSON/CSV export remain available.</p>
+
+    <footer>
+      &copy; 2026 Kraft Labs &middot; Publisher contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>

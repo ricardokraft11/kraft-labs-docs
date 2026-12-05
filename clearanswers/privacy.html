@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy & Security — ClearAnswers for Confluence | Kraft Labs</title>
+  <style>
+:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
+nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
+h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); font-size: 14px; }
+.badge { display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
+code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
+a { color: var(--accent); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="../index.html">Kraft Labs</a>
+      <a href="../clearanswers/index.html">ClearAnswers Docs</a>
+      <a href="../clearanswers/privacy.html">Privacy &amp; Security</a>
+      <a href="../clearanswers/support.html">Support</a>
+      <a href="../clearanswers/terms.html">Terms</a>
+    </nav>
+    
+<span class="badge">Zero Data Egress · Runs on Atlassian</span>
+<h1>Privacy Policy &amp; Data Security Statement</h1>
+<p class="muted">Product: ClearAnswers for Confluence &middot; Vendor: Kraft Labs &middot; Effective: December 5, 2026</p>
+
+<h2>1. Zero External Data Egress Architecture</h2>
+<p>ClearAnswers for Confluence is built <strong>100% on Atlassian Forge</strong> and qualifies for the <strong>Runs on Atlassian</strong> program:</p>
+<ul>
+  <li><strong>No external servers, no remotes, no outbound network calls.</strong> The app manifest declares zero <code>remotes</code> and zero external fetch permissions.</li>
+  <li><strong>Data residency inside Atlassian:</strong> questions, answers, votes, tags, and search tokens are stored exclusively in Atlassian-hosted <strong>Forge SQL</strong>; per-space role configurations are stored in <strong>Forge Storage (KVS)</strong>.</li>
+  <li><strong>Vendor cannot access tenant content:</strong> Kraft Labs does not receive, mirror, inspect, or store customer Confluence content on any external infrastructure.</li>
+</ul>
+
+<h2>2. Permissions &amp; Access Control</h2>
+<ul>
+  <li>Every Confluence REST API call executes as the active user (<code>asUser()</code>), honoring Confluence space and page permissions. Hidden spaces or restricted pages return not-found responses and are excluded from search, tag clouds, and exports.</li>
+  <li>Granular scopes used: <code>read:page:confluence</code>, <code>write:page:confluence</code>, <code>read:space:confluence</code>, <code>read:confluence-user</code>, and <code>storage:app</code>, plus platform-required event scopes (<code>read:confluence-content.summary</code>, <code>write:confluence-content</code>) strictly to receive page deleted/trashed/restored triggers.</li>
+</ul>
+
+<h2>3. Data Collected &amp; Retention</h2>
+<ul>
+  <li>Within your Atlassian tenant's Forge storage, ClearAnswers stores only user-authored Q&amp;A content, Atlassian account IDs for authorship/voting/roles, linked Confluence space/page IDs, and per-space policy settings.</li>
+  <li>No third-party analytics, tracking pixels, advertising SDKs, or AI model training are used.</li>
+  <li>Data remains under your Confluence Cloud organization's control and follows Atlassian Forge's tenant lifecycle and uninstall cleanup policies. Administrators can export all Q&amp;A data at any time in JSON or CSV format.</li>
+</ul>
+
+<h2>4. GDPR &amp; Data Subject Requests</h2>
+<p>Because customer data resides exclusively in Atlassian Forge storage within the customer's tenant, the customer acts as data controller and Atlassian hosts the underlying Forge platform. For privacy questions, security disclosures, or assistance, contact <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a>.</p>
+
+    <footer>
+      &copy; 2026 Kraft Labs &middot; Publisher contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
