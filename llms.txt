@@ -1,0 +1,34 @@
+# Kraft Labs
+
+> Deterministic workflow guards for Shopify, Wix Stores, and Atlassian Confluence Cloud, plus 11 pure-HTTP, source-grounded B2B decision intelligence Actors on the Apify Store & Apify MCP.
+
+## Shopify App Store (Live)
+- [CleanSplit — Order Splitter](https://apps.shopify.com/cleansplit-order-splitter): Native Shopify FulfillmentOrder splitting with zero duplicate orders, zero Analytics inflation, and stock-safe execution.
+- [CleanSplit Privacy Policy](https://cleansplit-app.onrender.com/privacy)
+- [CleanStock Inventory Guard Privacy Policy](https://cleanstock-app.onrender.com/privacy): Bulk CSV dry-run preview, mass-zeroing safety gate, Compare-and-Swap execution, and 1-click rollback.
+
+## Wix App Market (Live)
+- [SafeBulk — Bulk Price, Inventory & Catalog Guard](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/index.html): Wix-native Catalog V1 & V3 bulk price, inventory, CSV import, and SEO meta editor with dry-run diffs, guardrails, and optimistic rollback.
+- [SafeBulk Privacy Policy](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/privacy.html)
+- [SafeBulk Support](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/support.html)
+
+## Atlassian Confluence Cloud (Forge-native, Runs on Atlassian)
+- [ClearAnswers for Confluence](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/index.html): Zero-egress internal Q&A hub for Confluence Cloud.
+- [ClearGlossary for Confluence](https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/support.html): Zero-egress company glossary, inline term macros, page byline, and CSV/JSON import/export.
+
+## Apify Store & MCP Intelligence Suite (11 Public Actors)
+- [Kraft Labs on Apify](https://apify.com/kraftlabs)
+- [kraftlabs/sec-radar](https://apify.com/kraftlabs/sec-radar): SEC EDGAR 8-K, 10-K, 10-Q red-flag verdicts with verbatim quotes and exact character offsets.
+- [kraftlabs/kraft-apify-patents-radar](https://apify.com/kraftlabs/kraft-apify-patents-radar): Google Patents & USPTO prior-art triage with dated pre-priority checks and span localization.
+- [kraftlabs/kyb-entity-radar](https://apify.com/kraftlabs/kyb-entity-radar): US & Global Business Entity KYB, GLEIF LEI & SEC Form D risk radar.
+- [kraftlabs/gov-tenders-radar](https://apify.com/kraftlabs/gov-tenders-radar): EU TED & US Federal Contracts eligibility and disqualifier localization radar.
+- [kraftlabs/congress-trades-radar](https://apify.com/kraftlabs/congress-trades-radar): US House Financial Disclosures (PTR) stock trades, STOCK Act lateness & conflict-of-interest radar.
+- [kraftlabs/seo-geo-radar](https://apify.com/kraftlabs/seo-geo-radar): Technical SEO, AI-bot robots.txt, llms.txt & GEO/AEO citability auditor.
+- [kraftlabs/playstore-pain-radar](https://apify.com/kraftlabs/playstore-pain-radar): Google Play 1-3 star reviews pain-point, billing & churn intelligence radar.
+- [kraftlabs/appstore-pain-radar](https://apify.com/kraftlabs/appstore-pain-radar): Apple App Store reviews crash, billing & churn intelligence radar.
+- [kraftlabs/hackernews-buying-radar](https://apify.com/kraftlabs/hackernews-buying-radar): Hacker News B2B buying intent, competitor churn & pricing objection radar.
+- [kraftlabs/ats-hiring-signals-radar](https://apify.com/kraftlabs/ats-hiring-signals-radar): Greenhouse, Lever & Ashby ATS jobs, salary ranges & B2B buying-signal radar.
+- [kraftlabs/news-crisis-radar](https://apify.com/kraftlabs/news-crisis-radar): Google News event, sentiment & PR crisis intelligence radar.
+
+## Contact
+- Publisher: Kraft Labs (`ricardovirya@gmail.com`)
