@@ -1,43 +1,126 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Support — SafeBulk for Wix | Kraft Labs</title>
-  <style>
-:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-.wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
-nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-nav a:hover { text-decoration: underline; }
-h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
-h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: 14px; }
-a { color: var(--accent); }
-footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
-</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support and FAQ: SafeBulk for Wix Stores | Kraft Labs</title>
+  <meta name="description" content="How to get help with SafeBulk for Wix Stores, and answers about previews, safety checks, CSV uploads, sale prices, SEO text and rollback.">
+  <link rel="canonical" href="https://ricardokraft11.github.io/kraft-labs-docs/safebulk/support.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:title" content="Support and FAQ: SafeBulk for Wix Stores | Kraft Labs">
+  <meta property="og:description" content="How to get help with SafeBulk for Wix Stores, and answers about previews, safety checks, CSV uploads, sale prices, SEO text and rollback.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ricardokraft11.github.io/kraft-labs-docs/safebulk/support.html">
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a href="../index.html">Kraft Labs</a>
-      <a href="index.html">SafeBulk Docs</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html">Terms</a>
-    </nav>
-    <h1>Support &amp; FAQ — SafeBulk</h1>
-    <p>Need help with a bulk catalog update, CSV import format, or rollback conflict? Email <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a> (typical response within 1 business day).</p>
-    <h2>Frequently Asked Questions</h2>
-    <ul>
-      <li><strong>Does SafeBulk work on both Wix Catalog V1 and V3?</strong> Yes. SafeBulk detects your store's catalog version automatically, including multi-location inventory on Catalog V3.</li>
-      <li><strong>Why was an item skipped during 1-click rollback?</strong> SafeBulk uses optimistic conflict checking: if a customer order or another edit changed that SKU's price or quantity after the batch ran, SafeBulk skips overwriting it and logs <code>CONFLICT_SKIPPED</code> so live stock stays accurate.</li>
-      <li><strong>What columns are required for CSV uploads?</strong> Use header columns <code>sku,price,quantity</code> (and optional <code>location_id</code> for V3 multi-location stores). Leave blank cells for fields you do not want to change.</li>
-    </ul>
-    <footer>&copy; 2026 Kraft Labs &middot; Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></footer>
-  </div>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Kraft Labs</a>
+      <nav class="sitenav" aria-label="Site">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../index.html#data-tools">Data tools</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <div class="doc-head">
+        <p class="product-name"><a href="index.html">SafeBulk</a>, an app for Wix Stores</p>
+        <h1>Support</h1>
+        <nav class="subnav" aria-label="SafeBulk">
+          <a href="index.html">Overview</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="support.html" aria-current="page">Support</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+      <div class="doc">
+        <p class="note">Email <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a>. Support hours are Monday to Friday, 09:00 to 18:00 Brasília time (UTC−3), and a first reply usually arrives within one business day.</p>
+        <p>It helps to include your site address, the plan you are on, what you were trying to change, and the message SafeBulk showed. A batch export from History is the fastest way to show us what happened. Please do not send passwords.</p>
+
+        <h2>Getting started</h2>
+        <h3>Which stores does SafeBulk work with?</h3>
+        <p>Any Wix site with Wix Stores. SafeBulk detects whether the store uses Catalog V1 or the newer Catalog V3. Both are supported.</p>
+        <h3>SafeBulk says “Add Wix Stores to use SafeBulk”. What now?</h3>
+        <p>The site does not have Wix Stores installed. Add Wix Stores, create your products, then open SafeBulk again and select “Check again”.</p>
+        <h3>Does my store change when I build a preview?</h3>
+        <p>No. A preview only reads your catalog. The store changes when you apply, and only for the rows the preview marks as changing.</p>
+
+        <h2>Previews and safety checks</h2>
+        <h3>Why is my batch on hold?</h3>
+        <p>SafeBulk stops a batch that looks like a costly mistake and asks you to confirm it: five or more products going from in stock to zero, a price falling by more than half or to zero, a price rising by more than 300%, or 100 or more products changing at once. If the batch is what you meant, choose a reason and apply. The reason is saved with the batch.</p>
+        <h3>Can I turn the safety checks off?</h3>
+        <p>No. They ask for one extra confirmation, and they are the reason a wrong file cannot empty your store by accident.</p>
+        <h3>Why was a row skipped in the preview?</h3>
+        <p>The row cannot be applied and is left alone. The reason is shown in the row, for example “SKU not found in the catalog”. For CSV uploads, the error report gives you every skipped row in one file.</p>
+        <h3>What is the stock value figure?</h3>
+        <p>How much the batch moves the total value of your tracked stock: price multiplied by units on hand, after the batch minus before. Products without tracked stock are left out of it.</p>
+
+        <h2>CSV upload</h2>
+        <h3>What should the file look like?</h3>
+        <p>A header row with <code>sku</code> and at least one of <code>price</code> or <code>quantity</code>. A <code>location_id</code> column is optional. You can download a template from the CSV tab.</p>
+        <pre><code>sku,price,quantity
+SHIRT-BLUE-M,24.99,40
+MUG-WHITE,,0</code></pre>
+        <p>Leave a cell blank to keep the current value. In the example, the mug keeps its price and its stock is set to 0.</p>
+        <h3>How are rows matched to products?</h3>
+        <p>By exact SKU, including upper and lower case. SafeBulk never guesses. A SKU that is missing from your catalog, or used by more than one product, is skipped and reported.</p>
+        <h3>Why does a row say “Duplicate SKU in the CSV”?</h3>
+        <p>The same SKU appears more than once for the same location. SafeBulk skips all copies so that it cannot pick the wrong one. Remove the duplicates and upload again.</p>
+        <h3>How do I update stock in one location?</h3>
+        <p>On Catalog V3 stores with several locations, add a <code>location_id</code> column. This needs the Pro plan. If a product is stocked in several locations and a row has no <code>location_id</code>, the stock change is skipped.</p>
+        <h3>How large can the file be?</h3>
+        <p>Up to 5,000 rows and 2 MB. The number of rows you can apply in one batch depends on your plan.</p>
+        <h3>Why does a row say “Inventory is not tracked by quantity”?</h3>
+        <p>The product is set to in stock or out of stock in Wix Stores instead of a tracked quantity. Switch it to track quantity in Wix Stores to manage its stock by number.</p>
+
+        <h2>Prices and sales</h2>
+        <h3>What is the strikethrough price?</h3>
+        <p>The original price shown crossed out next to the sale price, also called the compare-at price. SafeBulk can start a sale by keeping today’s price as the strikethrough price, and end one by making the strikethrough price the price again.</p>
+        <h3>Why can’t a variant have its own sale price?</h3>
+        <p>Catalog V1 stores one discount for the whole product, so a single variant cannot be on sale by itself. On these products SafeBulk can change variant prices, but skips rows that ask for a sale price on one variant.</p>
+        <h3>Why does a row say the product’s prices are locked?</h3>
+        <p>On Catalog V1, a product that has variants and a product discount cannot be re-priced safely in bulk. Remove the discount in Wix Stores first, then run the batch.</p>
+
+        <h2>SEO</h2>
+        <h3>What are the limits for SEO text?</h3>
+        <p>60 characters for the SEO title and 155 for the meta description, which is roughly what search engines display. The count under each field uses a real product from your store.</p>
+        <h3>Which placeholders can I use?</h3>
+        <p><code>{{name}}</code>, <code>{{sku}}</code>, <code>{{price}}</code>, <code>{{compare_at_price}}</code>, <code>{{ribbon}}</code> and <code>{{store_name}}</code>.</p>
+        <h3>Will SafeBulk overwrite SEO titles I wrote by hand?</h3>
+        <p>Not if you tick the option to fill in only the fields that are empty.</p>
+
+        <h2>Rollback and history</h2>
+        <h3>How does rollback work?</h3>
+        <p>Before applying a batch, SafeBulk saves the original value of each item. Rollback restores those values.</p>
+        <h3>Why were some items left out of a rollback?</h3>
+        <p>Those items changed after the batch ran, for example because a customer bought one or someone edited the product. Restoring the old value would erase that change, so SafeBulk leaves the item as it is and tells you. Review these items yourself.</p>
+        <h3>Why were some items skipped when I applied a batch?</h3>
+        <p>They changed between your preview and the moment you applied. Build a new preview to see the current values.</p>
+        <h3>Can I roll back part of a batch?</h3>
+        <p>No. A rollback covers every item of the batch that can be restored safely.</p>
+        <h3>How long is history kept?</h3>
+        <p>7 days on Free, 30 days on Starter and 365 days on Pro. Export the history as CSV at any time to keep your own copy.</p>
+        <h3>A batch never finishes applying or rolling back.</h3>
+        <p>The browser tab was probably closed while the batch was running. Open the History tab, select the batch and resume it. It continues from where it stopped.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sitefoot">
+    <div class="wrap">
+      <p>&copy; 2026 Kraft Labs. Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></p>
+      <ul>
+        <li><a href="../index.html#apps">Apps</a></li>
+        <li><a href="../index.html#data-tools">Data tools</a></li>
+        <li><a href="https://apify.com/kraftlabs">Kraft Labs on Apify</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>

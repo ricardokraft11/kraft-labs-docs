@@ -1,66 +1,87 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ClearAnswers for Confluence Documentation | Kraft Labs</title>
-  <style>
-:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-.wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
-nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-nav a:hover { text-decoration: underline; }
-h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
-h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: 14px; }
-.badge { display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
-code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
-a { color: var(--accent); }
-footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
-</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClearAnswers for Confluence: questions and answers inside Confluence Cloud | Kraft Labs</title>
+  <meta name="description" content="ClearAnswers adds questions and answers to Confluence Cloud, with search, roles per space, a page macro and export. It runs on Atlassian Forge, so content stays in your Atlassian site.">
+  <link rel="canonical" href="https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/index.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:title" content="ClearAnswers for Confluence: questions and answers inside Confluence Cloud | Kraft Labs">
+  <meta property="og:description" content="ClearAnswers adds questions and answers to Confluence Cloud, with search, roles per space, a page macro and export. It runs on Atlassian Forge, so content stays in your Atlassian site.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/index.html">
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a href="../index.html">Kraft Labs</a>
-      <a href="../clearanswers/index.html">ClearAnswers Docs</a>
-      <a href="../clearanswers/privacy.html">Privacy &amp; Security</a>
-      <a href="../clearanswers/support.html">Support</a>
-      <a href="../clearanswers/terms.html">Terms</a>
-    </nav>
-    
-<span class="badge">Runs on Atlassian · Forge-Native</span>
-<h1>ClearAnswers for Confluence</h1>
-<p>Internal Q&amp;A built 100% on Atlassian Forge. Your questions, answers, votes, and role policies stay inside your Atlassian tenant via Forge SQL and Forge KVS.</p>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Kraft Labs</a>
+      <nav class="sitenav" aria-label="Site">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../index.html#data-tools">Data tools</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <div class="doc-head">
+        <p class="product-name">An app for Confluence Cloud</p>
+        <h1>ClearAnswers for Confluence</h1>
+        <p class="standfirst">Questions and answers inside Confluence Cloud. People ask, colleagues answer, and a good answer can become a page. It runs on Atlassian Forge, so the content stays in your Atlassian site.</p>
+        <p class="meta">In review at the Atlassian Marketplace.</p>
+        <nav class="subnav" aria-label="ClearAnswers">
+          <a href="index.html" aria-current="page">Overview</a>
+          <a href="privacy.html">Privacy and security</a>
+          <a href="support.html">Support</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+      <div class="doc">
+        <h2>What it does</h2>
+        <h3>Search that reads the answers too</h3>
+        <p>Search covers the title, the question and every answer. It ignores accents and matches the beginning of a word, so a half-typed term already finds something.</p>
+        <h3>One hub for the site, one for each space</h3>
+        <p>The site-wide hub is under <em>Apps &rarr; ClearAnswers</em>. Each space has its own under <em>Questions &amp; Answers</em> in the space sidebar.</p>
+        <h3>Questions on the page they are about</h3>
+        <p>The <em>Questions on this page</em> macro lists the questions linked to a Confluence page, and a badge in the page header shows how many are still open.</p>
+        <h3>From a solved question to a page</h3>
+        <p>A solved question and its accepted answer can be turned into a regular Confluence page under the page it was linked to.</p>
+        <h3>Roles for each space</h3>
+        <p>Decide per space who can ask, who answers as an expert, who moderates and who administers, and which tags are allowed. Confluence site administrators always keep full access.</p>
+        <h3>Export</h3>
+        <p>Export the whole site or one space as JSON, which keeps everything, or as CSV, which is written so that a spreadsheet cannot run a cell as a formula.</p>
 
-<h2>Key Capabilities</h2>
-<ul>
-  <li><strong>Full-text answer search:</strong> indexes title, question body, and every answer with accent-insensitive, prefix-aware ranking.</li>
-  <li><strong>Global Hub + Space Hubs:</strong> access site-wide Q&amp;A under <em>Apps &rarr; ClearAnswers</em> and per-space Q&amp;A in every space sidebar.</li>
-  <li><strong>Inline Page Macro &amp; Byline Badge:</strong> embed <em>Questions on this page</em> on any Confluence page and view live open question counts in the page header.</li>
-  <li><strong>Promote to FAQ Page:</strong> turn a solved question and its accepted answer into a native Confluence page under the linked parent page.</li>
-  <li><strong>Per-Space Role Matrix:</strong> configure Askers, Responders (experts), Moderators, Space Q&amp;A Admins, and tag allow-lists per space. Confluence site administrators always retain full administrative access.</li>
-  <li><strong>One-Click Export:</strong> export lossless JSON or formula-injection-safe CSV for the whole site or a single space.</li>
-</ul>
+        <h2>Getting started</h2>
+        <ol>
+          <li>Install <strong>ClearAnswers for Confluence</strong> from the Atlassian Marketplace.</li>
+          <li>Open <strong>Apps &rarr; ClearAnswers</strong> for the site-wide hub, or <strong>Questions &amp; Answers</strong> in any space sidebar.</li>
+          <li>In the Confluence editor, type <code>/Questions on this page</code> to link questions to a page.</li>
+          <li>As a Confluence administrator, set the roles for each space and export data under <strong>Settings &rarr; ClearAnswers</strong>.</li>
+        </ol>
 
-<h2>Quick Start</h2>
-<ol>
-  <li>Install <strong>ClearAnswers for Confluence</strong> from the Atlassian Marketplace.</li>
-  <li>Open <strong>Apps &rarr; ClearAnswers</strong> to view the global Q&amp;A hub or open any space sidebar &rarr; <strong>Questions &amp; Answers</strong>.</li>
-  <li>Type <code>/Questions on this page</code> in the Confluence editor to link questions directly to a documentation page.</li>
-  <li>Confluence administrators can configure per-space roles and export data under <strong>Settings &rarr; ClearAnswers</strong>.</li>
-</ol>
+        <h2>If a subscription ends</h2>
+        <p>ClearAnswers uses Atlassian Marketplace cloud licensing. If a subscription lapses, the app becomes read-only: existing questions, search and the JSON and CSV export stay available.</p>
 
-<h2>Licensing Behavior</h2>
-<p>ClearAnswers uses Atlassian Marketplace cloud licensing. If a subscription lapses, ClearAnswers transitions gracefully to read-only mode so existing questions, search, and JSON/CSV export remain available.</p>
+        <h2>Where your content lives</h2>
+        <p>ClearAnswers is built entirely on Atlassian Forge. Questions, answers, votes and role settings are stored in Forge SQL and Forge storage inside your Atlassian site, and the app makes no calls to outside servers. The <a href="privacy.html">privacy and security statement</a> has the details.</p>
+      </div>
+    </div>
+  </main>
 
-    <footer>
-      &copy; 2026 Kraft Labs &middot; Publisher contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a>
-    </footer>
-  </div>
+  <footer class="sitefoot">
+    <div class="wrap">
+      <p>&copy; 2026 Kraft Labs. Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></p>
+      <ul>
+        <li><a href="../index.html#apps">Apps</a></li>
+        <li><a href="../index.html#data-tools">Data tools</a></li>
+        <li><a href="https://apify.com/kraftlabs">Kraft Labs on Apify</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>

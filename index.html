@@ -1,11 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Kraft Labs — Shopify, Wix, Atlassian Forge &amp; Apify MCP Intelligence Suite</title>
-  <meta name="description" content="Kraft Labs builds zero-egress cloud apps for Shopify, Wix Stores, and Atlassian Confluence plus 11 pure-HTTP Apify MCP decision intelligence Actors.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kraft Labs: apps for Shopify, Wix and Confluence, and data tools on Apify</title>
+  <meta name="description" content="Kraft Labs is an independent studio. Apps for Shopify, Wix Stores and Confluence Cloud that preview a change before it happens, and eleven data tools on Apify that quote their sources.">
   <link rel="canonical" href="https://ricardokraft11.github.io/kraft-labs-docs/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <meta property="og:title" content="Kraft Labs: apps for Shopify, Wix and Confluence, and data tools on Apify">
+  <meta property="og:description" content="Kraft Labs is an independent studio. Apps for Shopify, Wix Stores and Confluence Cloud that preview a change before it happens, and eleven data tools on Apify that quote their sources.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ricardokraft11.github.io/kraft-labs-docs/">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -20,127 +27,260 @@
     ]
   }
   </script>
-  <style>
-:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-.wrap { max-width: 920px; margin: 0 auto; padding: 48px 24px 80px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
-nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-nav a:hover { text-decoration: underline; }
-h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
-h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: 14px; }
-.badge { display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
-.pill { display: inline-block; background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 999px; padding: 2px 9px; font-size: 11px; font-weight: 700; margin-left: 6px; vertical-align: middle; }
-.pill.live { background: rgba(52, 211, 153, 0.14); color: var(--ok); border-color: rgba(52, 211, 153, 0.35); }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
-.actor-grid { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 12px; }
-.actor-item { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: rgba(15, 23, 42, 0.55); }
-.actor-item img { width: 44px; height: 44px; border-radius: 9px; flex-shrink: 0; }
-.actor-item strong a { color: #fff; text-decoration: none; }
-.actor-item strong a:hover { color: var(--accent); text-decoration: underline; }
-.actor-item span { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
-code, pre { background: #1e293b; border-radius: 6px; font-size: 0.9em; }
-code { padding: 2px 6px; }
-pre { padding: 14px 16px; overflow-x: auto; border: 1px solid var(--border); }
-a { color: var(--accent); }
-footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
-</style>
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a href="index.html">Kraft Labs</a>
-      <a href="https://apps.shopify.com/cleansplit-order-splitter">CleanSplit (Shopify)</a>
-      <a href="safebulk/index.html">SafeBulk (Wix)</a>
-      <a href="clearanswers/index.html">ClearAnswers (Atlassian)</a>
-      <a href="https://apify.com/kraftlabs">Apify MCP Suite (11)</a>
-      <a href="llms.txt">llms.txt</a>
-    </nav>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Kraft Labs</a>
+      <nav class="sitenav" aria-label="Site">
+        <a href="index.html#apps">Apps</a>
+        <a href="index.html#data-tools">Data tools</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <h1>Software that shows its work.</h1>
+      <p>Kraft Labs is an independent studio. We make apps for Shopify, Wix and Confluence that show you a change before it happens, and data tools on Apify that quote the source for every finding.</p>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
 
-<span class="badge">Kraft Labs &middot; Cloud Apps &amp; MCP Intelligence</span>
-<h1>Kraft Labs</h1>
-<p>Focused workflow guards, compliance utilities, and pure-HTTP MCP intelligence Actors for Shopify, Wix Stores, Atlassian Confluence Cloud, and Apify.</p>
+      <section class="section" id="apps" aria-labelledby="apps-title">
+        <header>
+          <h2 id="apps-title">Apps</h2>
+          <p>Five apps that live inside the platform you already use. Each one is listed in that platform’s own marketplace, or on its way there.</p>
+        </header>
+        <ul class="products">
+          <li class="product">
+            <div>
+              <h3><a href="https://apps.shopify.com/cleansplit-order-splitter">CleanSplit</a></h3>
+              <p class="platform">for Shopify</p>
+              <p class="status status-live">Live on the Shopify App Store</p>
+            </div>
+            <div class="product-body">
+              <p>Splits one order into several shipments using Shopify’s own fulfillment orders. There are no duplicate orders, so sales reports and stock counts stay right.</p>
+              <ul class="links">
+              <li><a href="https://apps.shopify.com/cleansplit-order-splitter">Shopify App Store</a></li>
+              <li><a href="https://cleansplit-app.onrender.com/privacy">Privacy policy</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="product">
+            <div>
+              <h3>CleanStock</h3>
+              <p class="platform">for Shopify</p>
+              <p class="status">Not listed yet</p>
+            </div>
+            <div class="product-body">
+              <p>Updates stock from a CSV file. You see what will change first, an upload that would zero out many products is stopped for a second look, and an update can be undone.</p>
+              <ul class="links">
+              <li><a href="https://cleanstock-app.onrender.com/privacy">Privacy policy</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="product">
+            <div>
+              <h3><a href="safebulk/index.html">SafeBulk</a></h3>
+              <p class="platform">for Wix Stores</p>
+              <p class="status status-review">In review at the Wix App Market</p>
+            </div>
+            <div class="product-body">
+              <p>Changes prices, stock and SEO text across a catalog. Every change is previewed, risky batches wait for a confirmation, and a batch can be rolled back without overwriting sales made in the meantime.</p>
+              <ul class="links">
+              <li><a href="safebulk/index.html">Overview</a></li>
+              <li><a href="safebulk/privacy.html">Privacy policy</a></li>
+              <li><a href="safebulk/support.html">Support</a></li>
+              <li><a href="safebulk/terms.html">Terms</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="product">
+            <div>
+              <h3><a href="clearanswers/index.html">ClearAnswers</a></h3>
+              <p class="platform">for Confluence Cloud</p>
+              <p class="status status-review">In review at the Atlassian Marketplace</p>
+            </div>
+            <div class="product-body">
+              <p>Questions and answers inside Confluence, with search, roles per space and export. It runs on Atlassian Forge, so the content stays in your Atlassian site.</p>
+              <ul class="links">
+              <li><a href="clearanswers/index.html">Overview</a></li>
+              <li><a href="clearanswers/privacy.html">Privacy and security</a></li>
+              <li><a href="clearanswers/support.html">Support</a></li>
+              <li><a href="clearanswers/terms.html">Terms</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="product">
+            <div>
+              <h3><a href="clearglossary/index.html">ClearGlossary</a></h3>
+              <p class="platform">for Confluence Cloud</p>
+              <p class="status status-review">In review at the Atlassian Marketplace</p>
+            </div>
+            <div class="product-body">
+              <p>One glossary for the terms and acronyms a company uses, with live definitions on pages and import and export in CSV or JSON. Also built on Forge.</p>
+              <ul class="links">
+              <li><a href="clearglossary/index.html">Overview</a></li>
+              <li><a href="clearglossary/privacy.html">Privacy and security</a></li>
+              <li><a href="clearglossary/support.html">Support</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </section>
 
-<div class="card">
-  <h2 style="margin-top:0;border:0;padding:0">Shopify App Store <span class="pill live">Live</span></h2>
-  <p><strong><a href="https://apps.shopify.com/cleansplit-order-splitter">CleanSplit — Order Splitter</a>:</strong> Native FulfillmentOrder splitting without duplicate orders, inflated Analytics, or inventory drift. <a href="https://apps.shopify.com/cleansplit-order-splitter">Install on Shopify App Store</a> &middot; <a href="https://cleansplit-app.onrender.com/privacy">Privacy Policy</a></p>
-  <p><strong>CleanStock Inventory Guard:</strong> Bulk CSV dry-run preview, mass-zeroing safety gate, Compare-and-Swap execution, and 1-click conflict-safe rollback. <a href="https://cleanstock-app.onrender.com/privacy">Privacy Policy</a></p>
-</div>
+      <section class="section" id="data-tools" aria-labelledby="data-title">
+        <header>
+          <h2 id="data-title">Data tools on Apify</h2>
+          <p>Eleven Actors on the Apify Store. Each one reads a public source and returns structured rows with the evidence attached.</p>
+        </header>
+        <div>
+          <p class="lede">You pay per result, there is nothing to install, and every Actor also works as a tool for an AI assistant through Apify’s MCP server.</p>
+          <div class="group">
+            <h3>Filings, companies and public records</h3>
+            <ul class="tools">
+              <li class="tool">
+                <img src="icons/small/sec-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/sec-radar">SEC Filing Red-Flag Radar</a>
+                  <p>Reads 8-K, 10-K and 10-Q filings and flags auditor changes, restatements, going-concern doubt and executive exits, each with the exact quote from the filing.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/kyb-entity-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/kyb-entity-radar">Entity KYB Radar</a>
+                  <p>Looks a company up in GLEIF legal-entity records and SEC Form D filings, and rates what a due-diligence review should look at.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/congress-trades-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/congress-trades-radar">US Congress Stock Trades Radar</a>
+                  <p>Turns the official US House transaction reports into rows: who traded what, the reported amount, the dates, and a link to the PDF.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/gov-tenders-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/gov-tenders-radar">EU and US Tenders Radar</a>
+                  <p>Searches EU TED tenders and US federal contract awards, checks them against what your company does, and quotes the clauses that would rule you out.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/kraft-apify-patents-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/kraft-apify-patents-radar">Patent Prior Art Radar</a>
+                  <p>Searches Google Patents by number, claim, keyword or CPC class, keeps the references dated early enough to count, and returns the matching passages.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>What customers and the market are saying</h3>
+            <ul class="tools">
+              <li class="tool">
+                <img src="icons/small/playstore-pain-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/playstore-pain-radar">Google Play Pain-Point Radar</a>
+                  <p>Sorts Google Play reviews into nine kinds of problem, marks the ones where someone is about to leave, and summarises each app.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/appstore-pain-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/appstore-pain-radar">App Store Pain-Point Radar</a>
+                  <p>The same triage for Apple App Store reviews: bugs you can reproduce, lost payments, feature requests and releases that went badly.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/hackernews-buying-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/hackernews-buying-radar">Hacker News Buying Intent Radar</a>
+                  <p>Finds Hacker News posts and comments where people are choosing a tool, leaving a competitor or objecting to a price.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/news-crisis-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/news-crisis-radar">News and PR Crisis Radar</a>
+                  <p>Follows Google News coverage of a company or topic, removes duplicates, and rates how much each story matters.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Hiring and web presence</h3>
+            <ul class="tools">
+              <li class="tool">
+                <img src="icons/small/ats-hiring-signals-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/ats-hiring-signals-radar">ATS Hiring Signals Radar</a>
+                  <p>Reads the open roles of any company on Greenhouse, Lever or Ashby: salary, remote policy, days open, and what the hiring suggests the company will buy next.</p>
+                </div>
+              </li>
+              <li class="tool">
+                <img src="icons/small/seo-geo-radar.png" alt="" width="44" height="44" loading="lazy">
+                <div>
+                  <a href="https://apify.com/kraftlabs/seo-geo-radar">SEO and AI-Search Auditor</a>
+                  <p>Audits a page or a site for technical SEO and for how well AI assistants can read and cite it, then lists the fixes in order of priority.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="group prose">
+            <h3>Using them from an AI assistant</h3>
+            <p>Add this address as an MCP server in Claude, Cursor or another client that supports MCP, and list the Actors you want after <code>actors=</code>. Apify asks you to sign in the first time.</p>
+            <pre><code>https://mcp.apify.com/?actors=kraftlabs/sec-radar,kraftlabs/seo-geo-radar,kraftlabs/kyb-entity-radar</code></pre>
+            <p><a href="https://apify.com/kraftlabs">All eleven Actors on the Apify Store</a></p>
+          </div>
+        </div>
+      </section>
 
-<div class="card">
-  <h2 style="margin-top:0;border:0;padding:0">Wix App Market <span class="pill live">Live</span></h2>
-  <p><strong>SafeBulk — Bulk Price, Inventory &amp; Catalog Guard:</strong> Wix-native Catalog V1 &amp; V3 bulk price, inventory, CSV import, and SEO meta editor with dry-run diffs, mass-zero/price-drop guardrails, and optimistic 1-click rollback. Zero customer PII.</p>
-  <p><a href="safebulk/index.html">Documentation</a> &middot; <a href="safebulk/privacy.html">Privacy Policy</a> &middot; <a href="safebulk/support.html">Support</a> &middot; <a href="safebulk/terms.html">Terms</a></p>
-</div>
+      <section class="section" id="approach" aria-labelledby="approach-title">
+        <header>
+          <h2 id="approach-title">What to expect</h2>
+        </header>
+        <dl class="commitments">
+          <div>
+            <dt>A preview before a change</dt>
+            <dd>The apps that edit a store show the before and after value of every item first. Nothing is saved until you say so, and changes that look like a mistake are held for a second look.</dd>
+          </div>
+          <div>
+            <dt>A way back</dt>
+            <dd>Bulk changes keep a record of the previous values so a batch can be undone. The Confluence apps export everything they hold as JSON or CSV at any time, including after a subscription ends.</dd>
+          </div>
+          <div>
+            <dt>Evidence, not just a verdict</dt>
+            <dd>The data tools return the passage a finding is based on and a link to the original document, so a person can check it in a minute.</dd>
+          </div>
+        </dl>
+      </section>
 
-<div class="card">
-  <h2 style="margin-top:0;border:0;padding:0">Atlassian Marketplace (Confluence Cloud · Forge) <span class="pill">In Review</span></h2>
-  <p>100% Forge-native, zero-egress apps engineered for <strong>Runs on Atlassian</strong>:</p>
-  <ul>
-    <li><strong>ClearAnswers for Confluence:</strong> Internal Q&amp;A with full-text search, per-space roles, inline macros &amp; JSON/CSV export (<a href="clearanswers/index.html">Docs</a> &middot; <a href="clearanswers/privacy.html">Privacy</a> &middot; <a href="clearanswers/support.html">Support</a>)</li>
-    <li><strong>ClearGlossary for Confluence:</strong> Instant terminology &amp; acronym glossary with inline term macros, page byline &amp; bulk CSV/JSON import/export (<a href="clearglossary/privacy.html">Privacy</a> &middot; <a href="clearglossary/support.html">Support</a>)</li>
-  </ul>
-</div>
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <header>
+          <h2 id="contact-title">Contact</h2>
+        </header>
+        <div class="prose">
+          <p class="lede">Write to <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a> for support, a security report or a question before you install.</p>
+          <p>Support hours are Monday to Friday, 09:00 to 18:00 Brasília time (UTC−3). A first reply usually arrives within one business day. Each app also has its own support page with what to include in a request.</p>
+        </div>
+      </section>
 
-<div class="card">
-  <h2 style="margin-top:0;border:0;padding:0">Apify Store &amp; MCP Intelligence Suite (11 Actors) <span class="pill live">11/11 Public</span></h2>
-  <p>Pure-HTTP, zero-proxy, source-grounded B2B decision Actors with calibrated probabilities, pay-per-event billing, and native <strong>Apify MCP</strong> server support (<a href="https://apify.com/kraftlabs">apify.com/kraftlabs</a>):</p>
-  <ul class="actor-grid">
-    <li class="actor-item">
-      <img src="icons/sec-radar.png" alt="SEC Filing Red-Flag Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/sec-radar">SEC Filing Red-Flag Radar</a></strong><span>8-K, 10-K &amp; 10-Q material risk verdicts with verbatim quotes &amp; span offsets</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/kraft-apify-patents-radar.png" alt="Patent Prior Art Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/kraft-apify-patents-radar">Patent Prior Art Radar</a></strong><span>Google Patents &amp; USPTO prior-art triage with pre-priority eligibility checks</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/kyb-entity-radar.png" alt="KYB Entity Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/kyb-entity-radar">US &amp; Global Entity KYB Radar</a></strong><span>GLEIF LEI + SEC Form D risk, shell/SPV detection &amp; EDD screening</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/gov-tenders-radar.png" alt="EU TED & US Federal Tenders Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/gov-tenders-radar">EU TED &amp; US Federal Tenders Radar</a></strong><span>Procurement capability fit scoring &amp; disqualifying clause localization</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/congress-trades-radar.png" alt="US Congress Stock Trades Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/congress-trades-radar">US Congress Stock Trades Radar</a></strong><span>House PTR stock trades, STOCK Act lateness &amp; conflict-of-interest signals</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/seo-geo-radar.png" alt="SEO + GEO/AEO Auditor icon">
-      <div><strong><a href="https://apify.com/kraftlabs/seo-geo-radar">SEO + GEO/AEO AI-Citability Auditor</a></strong><span>Technical SEO, AI crawler robots.txt, llms.txt &amp; calibrated GEO scoring</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/playstore-pain-radar.png" alt="Google Play Pain-Point Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/playstore-pain-radar">Google Play Pain-Point &amp; Churn Radar</a></strong><span>1–3&#9733; bug, billing &amp; churn triage across Android app reviews</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/appstore-pain-radar.png" alt="Apple App Store Pain-Point Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/appstore-pain-radar">Apple App Store Pain-Point &amp; Churn Radar</a></strong><span>iOS crash, billing complaint &amp; version-regression intelligence</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/hackernews-buying-radar.png" alt="Hacker News Buying Intent Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/hackernews-buying-radar">Hacker News Buying Intent Radar</a></strong><span>B2B switching intent, competitor churn &amp; pricing objections via Algolia HN</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/ats-hiring-signals-radar.png" alt="ATS Hiring Signals Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/ats-hiring-signals-radar">ATS Hiring Signals Radar</a></strong><span>Greenhouse, Lever &amp; Ashby pay ranges, remote checks &amp; B2B buying triggers</span></div>
-    </li>
-    <li class="actor-item">
-      <img src="icons/news-crisis-radar.png" alt="Google News Crisis Radar icon">
-      <div><strong><a href="https://apify.com/kraftlabs/news-crisis-radar">Google News Event &amp; PR Crisis Radar</a></strong><span>Earnings shocks, cyber breaches, lawsuits &amp; calibrated sentiment alerts</span></div>
-    </li>
-  </ul>
-  <p class="muted" style="margin-top:16px">Connect any Actor to Claude Desktop, Cursor, or Windsurf via Apify MCP:</p>
-  <pre><code>https://mcp.apify.com/?actors=kraftlabs/sec-radar,kraftlabs/seo-geo-radar,kraftlabs/kyb-entity-radar</code></pre>
-</div>
+    </div>
+  </main>
 
-    <footer>
-      &copy; 2026 Kraft Labs &middot; Publisher contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a> &middot; <a href="llms.txt">llms.txt</a>
-    </footer>
-  </div>
+  <footer class="sitefoot">
+    <div class="wrap">
+      <p>&copy; 2026 Kraft Labs. Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></p>
+      <ul>
+        <li><a href="index.html#apps">Apps</a></li>
+        <li><a href="index.html#data-tools">Data tools</a></li>
+        <li><a href="https://apify.com/kraftlabs">Kraft Labs on Apify</a></li>
+        <li><a href="llms.txt">llms.txt</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>

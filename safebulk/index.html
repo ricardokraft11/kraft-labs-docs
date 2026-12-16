@@ -1,50 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>SafeBulk — Bulk Price, Inventory &amp; Catalog Guard for Wix | Kraft Labs</title>
-  <style>
-:root { --bg: #0b1220; --card: #111a2e; --border: #233252; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --ok: #34d399; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
-.wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 32px; font-size: 14px; }
-nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-nav a:hover { text-decoration: underline; }
-h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: #fff; }
-h2 { font-size: 20px; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: 14px; }
-.badge { display: inline-block; background: rgba(52, 211, 153, 0.14); color: var(--ok); border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 14px; }
-.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
-code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
-a { color: var(--accent); }
-footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
-</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeBulk for Wix Stores: bulk prices, stock and SEO with a preview and a rollback | Kraft Labs</title>
+  <meta name="description" content="SafeBulk changes prices, stock and SEO text across a Wix Stores catalog. Every change is previewed, risky batches wait for a confirmation, and a batch can be rolled back.">
+  <link rel="canonical" href="https://ricardokraft11.github.io/kraft-labs-docs/safebulk/index.html">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <meta property="og:title" content="SafeBulk for Wix Stores: bulk prices, stock and SEO with a preview and a rollback | Kraft Labs">
+  <meta property="og:description" content="SafeBulk changes prices, stock and SEO text across a Wix Stores catalog. Every change is previewed, risky batches wait for a confirmation, and a batch can be rolled back.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ricardokraft11.github.io/kraft-labs-docs/safebulk/index.html">
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <a href="../index.html">Kraft Labs</a>
-      <a href="index.html">SafeBulk Docs</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-      <a href="terms.html">Terms</a>
-    </nav>
-    <span class="badge">Wix Stores · Catalog V1 &amp; V3 Native</span>
-    <h1>SafeBulk — Bulk Price, Inventory &amp; Catalog Guard</h1>
-    <p class="muted">Preview every bulk change before it touches live inventory or prices, block risky mistakes automatically, and revert safely with 1-click conflict-checked rollback.</p>
-    <div class="card">
-      <h2 style="margin-top:0;border:0;padding:0">Core Capabilities</h2>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">Kraft Labs</a>
+      <nav class="sitenav" aria-label="Site">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../index.html#data-tools">Data tools</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap">
+      <div class="doc-head">
+        <p class="product-name">An app for Wix Stores</p>
+        <h1>SafeBulk</h1>
+        <p class="standfirst">Change prices, stock and SEO text across a Wix Stores catalog. You see every change before it is saved, risky batches wait for your confirmation, and a batch can be rolled back.</p>
+        <p class="meta">In review at the Wix App Market.</p>
+        <nav class="subnav" aria-label="SafeBulk">
+          <a href="index.html" aria-current="page">Overview</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="support.html">Support</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+      <div class="doc">
+        <h2>What it does</h2>
+        <p>SafeBulk is a bulk editor for a Wix Stores catalog, built so that a bulk edit is never a leap of faith. It has four parts.</p>
+        <h3>Price and sale rules</h3>
+        <p>Raise or lower prices by a percentage or an amount, for a collection or for SKUs that share a prefix. End prices in .99 or .95. Start a sale with a strikethrough price, or end one.</p>
+        <h3>Stock and prices from a CSV file</h3>
+        <p>Upload a file with <code>sku</code>, <code>price</code> and <code>quantity</code> columns. Rows are matched by exact SKU. Rows that are missing from the catalog, duplicated or invalid are listed in an error report and left out.</p>
+        <h3>SEO and catalog details</h3>
+        <p>Fill in SEO titles and meta descriptions from a pattern such as <code>{{name}} | {{store_name}}</code>. Lengths are checked against what search engines display. Set or remove ribbons, and show or hide products.</p>
+        <h3>History</h3>
+        <p>Every batch is kept with the values from before and after, when it ran and what was skipped. You can export it as CSV.</p>
+
+        <h2>A preview first</h2>
+        <p>Every change starts as a preview: a table with the current and the new value of each item, how many products are affected and how the batch moves the value of your stock. Building a preview only reads your catalog. The store changes when you apply, and only for the rows the preview marks as changing.</p>
+
+        <h2>Batches that are held for a second look</h2>
+        <p>SafeBulk stops a batch and asks you to confirm it when the batch would:</p>
+        <ul>
+          <li>take five or more products from in stock to zero;</li>
+          <li>cut a price by more than half, or set it to zero;</li>
+          <li>raise a price by more than 300%;</li>
+          <li>change 100 or more products at once.</li>
+        </ul>
+        <p>If the change is what you meant, you choose a reason and continue. The reason is saved with the batch.</p>
+
+        <h2>Rolling back</h2>
+        <p>Before applying a batch, SafeBulk saves the original value of every item. Rolling back restores those values. If a product changed after the batch ran, for example because a customer bought one, SafeBulk leaves that product as it is and tells you, so current stock is never overwritten with an old number.</p>
+
+        <h2>Plans</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col"></th><th scope="col">Free</th><th scope="col">Starter</th><th scope="col">Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Price per month</th><td>$0</td><td>$14.99</td><td>$29.99</td></tr>
+              <tr><th scope="row">Free trial</th><td>None</td><td>7 days</td><td>7 days</td></tr>
+              <tr><th scope="row">Previews</th><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><th scope="row">Items per batch</th><td>25</td><td>500</td><td>5,000</td></tr>
+              <tr><th scope="row">CSV upload</th><td>Preview and error report</td><td>Preview and apply</td><td>Preview and apply</td></tr>
+              <tr><th scope="row">Rollbacks</th><td>1 per month</td><td>Unlimited</td><td>Unlimited</td></tr>
+              <tr><th scope="row">Stock per location</th><td>No</td><td>No</td><td>Yes</td></tr>
+              <tr><th scope="row">History and CSV export</th><td>7 days</td><td>30 days</td><td>365 days</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Billing is handled by Wix. SafeBulk never sees payment details.</p>
+
+        <h2>What it works with</h2>
+        <p>Any Wix site with Wix Stores, on both catalog versions (Catalog V1 and Catalog V3). On Catalog V3, stock can be updated per location.</p>
+
+        <h2>Your data</h2>
+        <p>SafeBulk reads and changes catalog data only. It has no access to customers, orders or payments, and everything it stores is kept inside your own Wix site. The <a href="privacy.html">privacy policy</a> has the details.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sitefoot">
+    <div class="wrap">
+      <p>&copy; 2026 Kraft Labs. Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></p>
       <ul>
-        <li><strong>Dual Catalog V1 &amp; V3 Support:</strong> Auto-detects Wix Catalog version, including V3 multi-location inventory.</li>
-        <li><strong>Dry-Run Diff &amp; Guardrails:</strong> Blocks mass zero-stock updates (&ge;5 SKUs), steep price cuts (&gt;50% or &le;$0), and extreme spikes (&gt;300%) unless explicitly confirmed with an audit reason.</li>
-        <li><strong>Optimistic 1-Click Rollback:</strong> Verifies current live values before reverting so concurrent customer orders are never overwritten blindly.</li>
-        <li><strong>CSV Upload, Bulk Price Rules &amp; SEO Quick-Fix:</strong> Unified dashboard for price/sale schedules, CSV stock imports, SEO meta templates, and filterable audit logs.</li>
+        <li><a href="../index.html#apps">Apps</a></li>
+        <li><a href="../index.html#data-tools">Data tools</a></li>
+        <li><a href="https://apify.com/kraftlabs">Kraft Labs on Apify</a></li>
+        <li><a href="../llms.txt">llms.txt</a></li>
       </ul>
     </div>
-    <footer>&copy; 2026 Kraft Labs &middot; Contact: <a href="mailto:ricardovirya@gmail.com">ricardovirya@gmail.com</a></footer>
-  </div>
+  </footer>
 </body>
 </html>
