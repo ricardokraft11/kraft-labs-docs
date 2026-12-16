@@ -14,7 +14,7 @@ Status on 2026-12-16: CleanSplit is live on the Shopify App Store. SafeBulk is i
 
 ## Data tools on the Apify Store
 
-All Actors are published under [apify.com/kraftlabs](https://apify.com/kraftlabs), are billed per result, and can be used as tools through the Apify MCP server (`https://mcp.apify.com/?actors=kraftlabs/<actor-name>`).
+All Actors are published under [apify.com/kraftlabs](https://apify.com/kraftlabs), are billed per result, and can be used as tools through the Apify MCP server (`https://mcp.apify.com?tools=kraftlabs/<actor-name>`).
 
 - [kraftlabs/sec-radar](https://apify.com/kraftlabs/sec-radar): Flags risk events in SEC 8-K, 10-K and 10-Q filings, with the exact quote and its position in the filing.
 - [kraftlabs/kyb-entity-radar](https://apify.com/kraftlabs/kyb-entity-radar): Company due-diligence checks from GLEIF legal-entity records and SEC Form D filings.
