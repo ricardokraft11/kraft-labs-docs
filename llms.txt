@@ -12,6 +12,10 @@ Status on 2026-12-16: CleanSplit is live on the Shopify App Store. SafeBulk is i
 - [ClearAnswers for Confluence](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/index.html): Questions and answers inside Confluence Cloud, built on Atlassian Forge. [Privacy and security](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/privacy.html), [support](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/support.html), [terms](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/terms.html).
 - [ClearGlossary for Confluence](https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/index.html): A shared glossary of terms and acronyms with live definitions on pages, built on Atlassian Forge. [Privacy and security](https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/privacy.html), [support](https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/support.html).
 
+## Federal contract research
+
+- [DHS forecast research and sample](https://ricardokraft11.github.io/kraft-labs-docs/federal-contracts/) matches three USCIS sign language interpreting forecasts to five previous orders as of December 20, 2026. Forecasts are tentative. A one-time custom brief for a single service area costs US$350, subject to scope confirmation by email.
+
 ## Data tools on the Apify Store
 
 All Actors are published under [apify.com/kraftlabs](https://apify.com/kraftlabs), are billed per result, and can be used as tools through the Apify MCP server (`https://mcp.apify.com?tools=kraftlabs/<actor-name>`).

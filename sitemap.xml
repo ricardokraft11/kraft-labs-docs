@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/llms.txt</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/llms.txt</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/safebulk/index.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/safebulk/privacy.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/safebulk/support.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -13,4 +13,5 @@
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/index.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/privacy.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/clearglossary/support.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://ricardokraft11.github.io/kraft-labs-docs/federal-contracts/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
