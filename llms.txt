@@ -2,11 +2,11 @@
 
 > Kraft Labs is an independent software studio. It makes apps for Shopify, Wix Stores and Confluence Cloud that preview a change before it happens, and eleven data tools (Actors) on the Apify Store that return structured findings with the source quoted.
 
-Status on 2026-12-16: CleanSplit is live on the Shopify App Store. SafeBulk is in review at the Wix App Market. ClearAnswers and ClearGlossary are in review at the Atlassian Marketplace. CleanStock is not listed yet. All eleven Apify Actors are public.
+Status on 2026-12-22: KraftSplit (formerly CleanSplit) is live on the Shopify App Store. SafeBulk is live on the Wix App Market. ClearAnswers and ClearGlossary are in review at the Atlassian Marketplace. CleanStock is not listed yet. All eleven Apify Actors are public.
 
 ## Apps
 
-- [CleanSplit for Shopify](https://apps.shopify.com/cleansplit-order-splitter): Splits one order into several shipments using Shopify fulfillment orders, with no duplicate orders. [Privacy policy](https://cleansplit-app.onrender.com/privacy).
+- [KraftSplit for Shopify](https://apps.shopify.com/cleansplit-order-splitter): Splits one order into several shipments using Shopify fulfillment orders, with no duplicate orders. [Privacy policy](https://cleansplit-app.onrender.com/privacy).
 - [CleanStock for Shopify, privacy policy](https://cleanstock-app.onrender.com/privacy): Stock updates from a CSV file with a preview, a stop on uploads that would zero out many products, and an undo.
 - [SafeBulk for Wix Stores](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/index.html): Bulk changes to prices, stock and SEO text with a preview, safety checks and a rollback. [Privacy policy](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/privacy.html), [support and FAQ](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/support.html), [terms](https://ricardokraft11.github.io/kraft-labs-docs/safebulk/terms.html).
 - [ClearAnswers for Confluence](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/index.html): Questions and answers inside Confluence Cloud, built on Atlassian Forge. [Privacy and security](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/privacy.html), [support](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/support.html), [terms](https://ricardokraft11.github.io/kraft-labs-docs/clearanswers/terms.html).

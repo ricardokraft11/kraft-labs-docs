@@ -1,7 +1,9 @@
 /* Kraft Labs — shared stylesheet.
    One serif family (Newsreader, self-hosted) carries the reading text and the
    headings; the system sans is used for navigation and small utility text.
-   The kraft-paper band at the top is the only strong colour on the page. */
+   The colours come from a drafting desk: the pale blue pencil used for working
+   notes fills the band at the top, blue-black ink carries the text, and a red
+   pencil marks what needs attention. Red never means an error here. */
 
 @font-face {
   font-family: "Newsreader";
@@ -19,14 +21,14 @@
 }
 
 :root {
-  --paper: #f7f8f6;
-  --ink: #18201c;
-  --ink-soft: #505b55;
-  --rule: #d6dbd4;
-  --kraft: #c9a677;
-  --kraft-deep: #7d5a2c;
-  --spruce: #0f5741;
-  --code-bg: #eceee9;
+  --paper: #ffffff;
+  --ink: #12213d;
+  --ink-soft: #4d5b72;
+  --rule: #cdd8e3;
+  --draft: #a3dcf0;
+  --link: #1a47b8;
+  --mark: #c8202f;
+  --code-bg: #eaf3f8;
 
   --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -49,15 +51,15 @@ body {
   font-size: 1.1875rem;
   line-height: 1.6;
   font-optical-sizing: auto;
-  font-variant-numeric: oldstyle-nums proportional-nums;
+  font-variant-numeric: lining-nums proportional-nums;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding-inline: var(--gutter); }
 
-a { color: var(--spruce); text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
-a:hover { text-decoration-thickness: 0.12em; }
+a { color: var(--link); text-decoration-thickness: 0.06em; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 0.12em; text-decoration-color: var(--mark); }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
 
 .skip { position: absolute; left: -999rem; top: 0; background: var(--ink); color: var(--paper); padding: 0.5rem 1rem; font-family: var(--sans); font-size: 0.9375rem; }
@@ -68,14 +70,9 @@ p { margin: 0 0 1em; }
 p, li, dd { text-wrap: pretty; }
 strong { font-weight: 600; }
 
-/* ---------- Masthead: the kraft band ---------- */
+/* ---------- Masthead: the drafting-blue band ---------- */
 
-.masthead {
-  background-color: var(--kraft);
-  /* A faint paper grain, so the band reads as material and not as a flat fill. */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .22  0 0 0 0 .15  0 0 0 0 .06  0 0 0 .32 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
-  color: var(--ink);
-}
+.masthead { background: var(--draft); color: var(--ink); }
 .masthead a { color: inherit; }
 
 .bar { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; padding-block: 1.125rem; }
@@ -124,9 +121,10 @@ main { padding-block: clamp(2.5rem, 6vw, 4.5rem) 1rem; }
 
 .status { font-family: var(--sans); font-size: 0.875rem; line-height: 1.4; color: var(--ink-soft); margin: 0.5rem 0 0; display: flex; align-items: baseline; gap: 0.5rem; }
 .status::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; border: 1.5px solid currentColor; transform: translateY(-0.02em); }
-.status-live { color: var(--spruce); }
+.status-live { color: var(--link); }
 .status-live::before { background: currentColor; }
-.status-review { color: var(--kraft-deep); }
+.status-review { color: var(--ink); }
+.status-review::before { border-color: var(--mark); }
 
 .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-family: var(--sans); font-size: 0.9375rem; }
 
@@ -168,7 +166,7 @@ pre code { background: none; padding: 0; font-size: 0.875rem; overflow-wrap: nor
 .subnav { display: flex; flex-wrap: wrap; gap: 0 1.75rem; font-family: var(--sans); font-size: 0.9375rem; margin-top: 2rem; border-bottom: 1px solid var(--rule); }
 .subnav a { color: var(--ink-soft); text-decoration: none; padding-block: 0.75rem; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .subnav a:hover { color: var(--ink); }
-.subnav a[aria-current] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
+.subnav a[aria-current] { color: var(--ink); border-bottom-color: var(--mark); font-weight: 600; }
 
 .doc { max-width: 42rem; padding-block: clamp(2rem, 5vw, 3rem) 1rem; }
 .doc h2 { font-size: 1.625rem; letter-spacing: -0.01em; margin: 2.5rem 0 0.75rem; }
@@ -179,7 +177,7 @@ pre code { background: none; padding: 0; font-size: 0.875rem; overflow-wrap: nor
 .doc li::marker { color: var(--ink-soft); }
 .doc > :last-child { margin-bottom: 0; }
 
-.note { border-left: 3px solid var(--kraft); padding: 0.25rem 0 0.25rem 1.125rem; margin: 1.5rem 0; }
+.note { border-left: 3px solid var(--mark); padding: 0.25rem 0 0.25rem 1.125rem; margin: 1.5rem 0; }
 .note > :last-child { margin-bottom: 0; }
 
 .table-scroll { overflow-x: auto; margin: 0 0 1.25em; }

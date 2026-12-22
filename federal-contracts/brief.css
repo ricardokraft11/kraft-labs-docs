@@ -5,25 +5,25 @@ body {font-variant-numeric: lining-nums; overflow-wrap:anywhere}
 .sheet h1 {font-size:clamp(2.7rem,5.65vw,4.7rem);max-width:15ch;line-height:1.025;letter-spacing:-.034em;font-weight:460;text-wrap:balance}
 .sheet p:not(.eyebrow){margin:1.1rem 0 1.65rem;max-width:42ch;font-size:clamp(1.17rem,2.3vw,1.39rem);line-height:1.45}
 .sheet .action,.action {background:var(--ink);color:white;display:inline-block;font-size:.96rem;font-weight:580;line-height:1.4;border:1px solid transparent;padding:.85rem 1.18rem;border-radius:.28rem;text-decoration:none}
-.action:hover,.action:focus-visible{background:var(--spruce);text-decoration:underline}
-figure {margin:0;padding:1.6rem clamp(1rem,2.5vw,1.75rem) 1.3rem;background:#f7f3e8;color:var(--ink);border:1px solid #8d6b3e;border-radius:3px;box-shadow:4px 5px 0 #97754569}
+.action:hover,.action:focus-visible{background:var(--link);text-decoration:underline}
+figure {margin:0;padding:1.6rem clamp(1rem,2.5vw,1.75rem) 1.3rem;background:var(--paper);color:var(--ink);border:1px solid var(--ink)}
 figure .eyebrow {font-size:.7rem;display:flex;justify-content:space-between;letter-spacing:.07em;gap:.7rem}
 figure svg{width:100%;height:auto;display:block}
-figcaption {font-size:.9rem;line-height:1.5;margin-top:1rem;padding-top:.85rem;border-top:1px solid #c8beaa}
+figcaption {font-size:.9rem;line-height:1.5;margin-top:1rem;padding-top:.85rem;border-top:1px solid var(--rule)}
 main h2 {font-size:clamp(2.1rem,4.3vw,3.15rem);line-height:1.1;letter-spacing:-.025em}
 .block {padding-block:clamp(2.25rem,5vw,4rem);border-top:1px solid var(--rule)}
 .block:first-child{border-top:none}
-.block .eyebrow {color:var(--spruce)}
+.block .eyebrow {color:var(--mark)}
 .lead {max-width:65ch;margin:1rem 0 1.35rem;line-height:1.5;font-size:1.25rem}
 .next {display:flex;justify-content:space-between;gap:1rem 2rem;align-items:center;flex-wrap:wrap;padding:1rem 0 1.35rem}
 .small,.fine,.sig,select,label{font-size:.94rem;line-height:1.55}
-select {padding:.55rem .65rem;border:1px solid #7a8982;border-radius:.22rem;background:white;color:var(--ink);max-width:100%;min-height:44px}
+select {padding:.55rem .65rem;border:1px solid var(--ink-soft);border-radius:.22rem;background:white;color:var(--ink);max-width:100%;min-height:44px}
 label{display:inline-block;margin:0 .65rem .4rem 0;font-weight:550}
-details {border-top:1px solid #87968c}
-details:last-of-type {border-bottom:1px solid #87968c}
+details {border-top:1px solid var(--ink-soft)}
+details:last-of-type {border-bottom:1px solid var(--ink-soft)}
 summary {cursor:pointer;display:flex;gap:1rem;align-items:center;justify-content:space-between;list-style:none;font-size:1rem;line-height:1.4;padding:1.25rem 0}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--spruce);font:1.6rem/1 var(--sans);width:1.25rem;flex:none}
+summary::after{content:"+";color:var(--link);font:1.6rem/1 var(--sans);width:1.25rem;flex:none}
 details[open] summary::after{content:"−"}
 summary:hover .name {text-decoration:underline;text-underline-offset:.22rem}
 .name {font-family:var(--serif);font-size:1.7rem;font-weight:520;letter-spacing:-.03em;flex:none;line-height:1.1}
@@ -39,15 +39,15 @@ summary:hover .name {text-decoration:underline;text-underline-offset:.22rem}
 .sig {font-variant-numeric:tabular-nums}
 .notes {margin:1.25rem 0 0;max-width:80ch}
 .panel {background:var(--ink);color:var(--paper);padding:clamp(1.4rem,4vw,3.25rem);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:1.25rem 2.75rem}
-.panel .eyebrow{color:#e2c395}
-.panel .action {color:var(--ink);background:#f0d7ad}
+.panel .eyebrow{color:var(--draft)}
+.panel .action {color:var(--ink);background:var(--draft)}
 .panel a:not(.action) {color:inherit}
 .panel a:focus-visible {outline-color:#fff}
 .panel p:last-child {margin-bottom:0}
 .panel ol{padding:0 0 0 1.25rem;margin:.25rem 0 1rem}
 .panel li{margin-bottom:.7rem}
-.panel li::marker{color:#e2c395;font-family:var(--sans);font-size:.97rem}
-.panel .fine{color:#dae1dc}
+.panel li::marker{color:var(--draft);font-family:var(--sans);font-size:.97rem}
+.panel .fine{color:#d5e0ec}
 .panel .price{font-size:1.4rem;line-height:1.35;margin:1.1rem 0}
 .method{display:grid;grid-template-columns:.75fr 1.25fr;gap:1.25rem 3rem;margin-top:2.4rem;color:var(--ink-soft)}
 .method h2{font-size:2rem;color:var(--ink)}
