@@ -34,4 +34,4 @@ All Actors are published under [apify.com/kraftlabs](https://apify.com/kraftlabs
 
 ## Contact
 
-- Kraft Labs, ricardovirya@gmail.com. Support hours: Monday to Friday, 09:00 to 18:00 Brasília time (UTC-3).
+- Kraft Labs, support@kraftlabs.dev. Support hours: Monday to Friday, 09:00 to 18:00 Brasília time (UTC-3).
